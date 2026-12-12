@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hai, Sayang ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background: #f8eee8;
+      font-family: Georgia, serif;
+      color: #684b4b;
+    }
+
+    .card {
+      background: #fffaf7;
+      max-width: 430px;
+      width: 100%;
+      padding: 40px 25px;
+      border-radius: 22px;
+      text-align: center;
+      box-shadow: 0 12px 40px #b58b8b30;
+    }
+
+    .heart {
+      font-size: 48px;
+      animation: beat 1.2s infinite;
+    }
+
+    @keyframes beat {
+      50% { transform: scale(1.2); }
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    p {
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    button {
+      background: #a65f70;
+      color: white;
+      border: none;
+      padding: 14px 25px;
+      border-radius: 30px;
+      font-size: 15px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    #message {
+      display: none;
+      margin-top: 25px;
+      animation: appear 1s;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .footer {
+      font-size: 13px;
+      margin-top: 30px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="heart">❤️</div>
+
+    <h1>Hai, sayang.</h1>
+
+    <p>
+      Aku punya sesuatu untuk kamu.
+      Tapi sebelum itu, jawab satu pertanyaan, boleh?
+    </p>
+
+    <button onclick="openMessage()">
+      Boleh, memangnya apa?
+    </button>
+
+    <div id="message">
+      <h2>Aku mau bilang sesuatu...</h2>
+
+      <p>
+        Dari sekian banyak hal yang bisa aku pilih
+        dalam hidup, aku senang karena salah satunya
+        adalah mengenal kamu.
+      </p>
+
+      <p>
+        Aku mungkin tidak selalu pandai menunjukkan
+        rasa sayang. Tapi aku ingin terus belajar
+        menjadi seseorang yang baik untuk kamu.
+      </p>
+
+      <h2>Jangan bosan sama aku, ya. ❤️</h2>
+
+      <p>
+        Masih banyak cerita yang ingin aku jalani
+        bersama kamu.
+      </p>
+    </div>
+
+    <div class="footer">
+      Dibuat dengan sedikit kode dan banyak rasa sayang.
+    </div>
+
+  </div>
+
+  <script>
+    function openMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
